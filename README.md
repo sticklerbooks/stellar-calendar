@@ -18,6 +18,7 @@ and converts any date in either direction, from Year 1 onward.
 | `web/data.js` | Generated: structure, meditations, and the almanac |
 | `generate.py` | Builds `data.js` and `wall.html`; holds the calendar rules |
 | `prep_images.py` | Renders the asterism plates from the source photographs |
+| `make_icons.py` | Builds the home-screen icons from `web/img/app/orion.jpg` |
 | `meditations/*.json` | The daily meditations, one file per month |
 | `server.js`, `package.json` | Zero-dependency Node server |
 | `test_app.js` | Runs the shipped `app.js` against a DOM stub and checks what it renders |
@@ -65,6 +66,8 @@ different year, change `WALL_YEAR`; to extend the moon-and-holiday almanac,
 change `ALMANAC_FROM` / `ALMANAC_TO` and the holiday tables beneath them.
 
 `prep_images.py` only needs rerunning if the source photographs change.
+`make_icons.py` only needs rerunning if you want a different crop or source
+photo for the home-screen icon (currently Orion's Belt, from `orion.jpg`).
 
 ## How the year is kept
 
