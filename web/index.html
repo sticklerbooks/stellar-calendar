@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1026">
+<meta name="description" content="A calendar of the visible stars: twelve asterism months of nine-day weeks, ending in the festival of Orion.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Stellar">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Stellar Calendar</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div>
+<main id="view"></main>
+<nav id="tabs" aria-label="Sections">
+  <button data-tab="today" class="active"><span class="glyph">✶</span>Day</button>
+  <button data-tab="week"><span class="glyph">▤</span>Week</button>
+  <button data-tab="month"><span class="glyph">▦</span>Month</button>
+  <button data-tab="year"><span class="glyph">✦</span>Year</button>
+  <button data-tab="convert"><span class="glyph">⇄</span>Convert</button>
+  <button data-tab="about"><span class="glyph">☰</span>About</button>
+</nav>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "stellar-calendar",
+  "version": "1.0.0",
+  "description": "The Stellar Calendar — 12 asterism months of nine-day weeks, ending in the festival of Orion.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
